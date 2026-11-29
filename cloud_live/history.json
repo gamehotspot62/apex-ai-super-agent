@@ -1,0 +1,41 @@
+[
+  {
+    "timestamp_utc": "2026-11-29T15:21:07.815033+00:00",
+    "symbol": "USOIL",
+    "stage": "STAGE_1_SURVEILLANCE",
+    "direction": "NEUTRAL",
+    "current_price": 83.04,
+    "prob_bullish": 0.3942,
+    "prob_bearish": 0.3405,
+    "meta_prob": 0.3987,
+    "vol_exp_prob": 0.6011,
+    "regime": "WEAK_BEARISH_TREND",
+    "supervisory_decision": "ABSTAIN_NO_TRADE"
+  },
+  {
+    "timestamp_utc": "2026-11-29T15:21:01.898416+00:00",
+    "symbol": "BTCUSD",
+    "stage": "ABSTAINED",
+    "direction": "NEUTRAL",
+    "current_price": 59978.94,
+    "prob_bullish": 0.3751,
+    "prob_bearish": 0.367,
+    "meta_prob": 0.3649,
+    "vol_exp_prob": 0.5635,
+    "regime": "WEAK_BEARISH_TREND",
+    "supervisory_decision": "ABSTAIN_NO_TRADE"
+  },
+  {
+    "timestamp_utc": "2026-11-29T15:20:56.519110+00:00",
+    "symbol": "XAUUSD",
+    "stage": "STAGE_1_SURVEILLANCE",
+    "direction": "NEUTRAL",
+    "current_price": 3668.5,
+    "prob_bullish": 0.3829,
+    "prob_bearish": 0.4227,
+    "meta_prob": 0.3344,
+    "vol_exp_prob": 0.4798,
+    "regime": "WEAK_BULLISH_TREND",
+    "supervisory_decision": "ABSTAIN_NO_TRADE"
+  }
+]

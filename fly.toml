@@ -1,0 +1,30 @@
+# Fly.io Global Cloud Deployment Config for APEX AI Super Agent
+app = "apex-ai-super-agent"
+primary_region = "fra"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8787"
+  APEX_OPERATING_MODE = "INTELLIGENCE"
+  APEX_CLOUD_POLL_SECONDS = "300"
+
+[http_service]
+  internal_port = 8787
+  force_https = true
+  auto_stop_machines = false
+  auto_start_machines = true
+  min_machines_running = 1
+
+[[http_service.checks]]
+  interval = "30s"
+  timeout = "5s"
+  grace_period = "20s"
+  method = "GET"
+  path = "/api/v1/cloud/health"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 2
+  memory_mb = 2048

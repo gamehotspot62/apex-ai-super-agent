@@ -1,0 +1,56 @@
+asset:
+  canonical_symbol: "XAUUSD"
+  display_name: "Gold vs US Dollar"
+  asset_class: "precious_metal"
+  broker_symbol_candidates: ["XAUUSDm", "XAUUSD", "XAUUSDc", "XAUUSDz", "XAUUSD.m"]
+  magic_number: 775101
+  contract_specs_default:
+    contract_size: 100.0
+    volume_min: 0.01
+    volume_max: 200.0
+    volume_step: 0.01
+    tick_size: 0.01
+    digits: 2
+    typical_spread_points: 20     # ~$0.20 typical Exness Standard spread
+    max_allowed_spread_points: 60 # Reject execution if spread > $0.60
+    commission_per_lot_usd: 0.0   # Exness Standard = spread-only; Raw = $7/lot
+    swap_long_usd_per_lot: -18.0
+    swap_short_usd_per_lot: 5.0
+    slippage_points_backtest: 5
+
+data_sources:
+  primary_exchange_proxy: "GC=F"  # COMEX Gold Futures (real exchange volume)
+  yahoo_spot_proxy: "XAUUSD=X"
+  cross_assets:
+    dxy: "DX-Y.NYB"
+    us10y: "^TNX"
+    tips_etf: "TIP"
+    silver: "SI=F"
+    vix: "^VIX"
+
+sessions_utc:
+  asian: [0, 7]
+  london: [7, 16]
+  new_york: [13, 21]
+  london_ny_overlap: [13, 16]
+  rollover_blackout: [21, 22]
+
+modeling:
+  primary_timeframe: "H1"
+  triple_barrier:
+    atr_period: 14
+    tp_atr_mult: 1.5
+    sl_atr_mult: 1.0
+    vertical_bars: 12
+  min_calibrated_probability: 0.50  # 3-class calibrated strict majority (>50% vs 33.3% uniform)
+  early_warning_probability: 0.46
+  max_features: 18
+  embargo_bars: 24
+
+risk_overrides:
+  risk_per_trade_pct: 0.50
+  sl_atr_multiplier: 1.5
+  tp_atr_multiplier: 2.25
+  breakeven_r_multiple: 1.0
+  trailing_atr_multiplier: 1.2
+  correlation_group: "metals_usd"

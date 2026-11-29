@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backups/
+logs/
+*.zip
+config/.env
+mql5/*.ex5

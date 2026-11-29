@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apex-market-intelligence"
+version = "1.0.0"
+description = "APEX — Adaptive Predictive Execution & Market Intelligence Platform for XAUUSD, BTCUSD, and USOIL on Exness MT5"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

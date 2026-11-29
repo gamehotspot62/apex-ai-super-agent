@@ -1,0 +1,21 @@
+# Render.com 1-Click Cloud Blueprint for APEX AI Super Agent
+services:
+  - type: web
+    name: apex-ai-super-agent
+    runtime: docker
+    plan: standard
+    region: frankfurt
+    healthCheckPath: /api/v1/cloud/health
+    envVars:
+      - key: PORT
+        value: "8787"
+      - key: APEX_OPERATING_MODE
+        value: INTELLIGENCE
+      - key: APEX_CLOUD_POLL_SECONDS
+        value: "300"
+      - key: APEX_API_KEY
+        generateValue: true
+    disk:
+      name: apex-audit-disk
+      mountPath: /app/data
+      sizeGB: 2

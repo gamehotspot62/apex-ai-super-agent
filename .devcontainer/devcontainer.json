@@ -1,0 +1,15 @@
+{
+  "name": "APEX AI Super Agent (GitHub Codespaces Cloud)",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "forwardPorts": [8787],
+  "portsAttributes": {
+    "8787": {
+      "label": "APEX Cloud Dashboard & MT5 API",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postStartCommand": "uvicorn apex.cloud.app:app --host 0.0.0.0 --port 8787"
+}

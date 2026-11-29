@@ -1,0 +1,67 @@
+project:
+  name: "APEX AI Super Agent"
+  version: "1.0.0"
+  default_operating_mode: "INTELLIGENCE" # INTELLIGENCE | SEMI_AUTOMATED | FULLY_AUTOMATED
+  allow_live_execution: false            # Must be explicitly enabled after demo validation
+  require_demo_account_default: true
+
+broker:
+  name: "Exness"
+  platform: "MetaTrader 5"
+  auto_detect_suffix: true
+  candidate_suffixes: ["m", "", "c", "r", "z", "_m", ".m"]
+  common_files_subdir: "APEX"
+  heartbeat_timeout_seconds: 30
+  stale_signal_max_age_seconds: 120
+  magic_number_base: 775000
+
+assets:
+  enabled: ["XAUUSD", "BTCUSD", "USOIL"]
+  config_dir: "config/assets"
+
+timeframes:
+  supported: ["M1", "M5", "M15", "M30", "H1", "H4", "D1", "W1"]
+  primary_research_tf: "H1"
+  intraday_signal_tfs: ["M5", "M15", "H1"]
+  structural_bias_tfs: ["H4", "D1"]
+
+forecast_horizons_minutes: [5, 15, 30, 60, 240, 1440]
+
+risk:
+  default_risk_per_trade_pct: 0.30
+  max_risk_per_trade_pct: 0.50
+  max_daily_loss_pct: 1.50
+  max_weekly_loss_pct: 3.00
+  max_portfolio_drawdown_pct: 4.50       # Hard portfolio drawdown cap < 5%
+  max_simultaneous_positions: 3
+  max_positions_per_asset: 1
+  max_correlated_exposure_pct: 1.00
+  min_free_margin_level_pct: 300.0
+  max_data_staleness_seconds: 180
+  duplicate_signal_cooldown_seconds: 900
+  news_blackout_minutes_before: 15
+  news_blackout_minutes_after: 15
+  allow_martingale: false
+  allow_grid_recovery: false
+  allow_uncontrolled_hedging: false
+  emergency_kill_switch: false
+
+dashboard:
+  host: "127.0.0.1"
+  port: 8787
+  refresh_interval_seconds: 5
+
+storage:
+  data_dir: "data"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  models_dir: "models"
+  reports_dir: "reports"
+  logs_dir: "logs"
+  audit_db_path: "data/apex_audit.sqlite"
+
+retraining:
+  min_new_samples: 500
+  psi_drift_alert_threshold: 0.20
+  brier_degradation_alert_pct: 15.0
+  auto_promote_challenger: false # Strictly forbidden; requires independent OOS validation + human sign-off

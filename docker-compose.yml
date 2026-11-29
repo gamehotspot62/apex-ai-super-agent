@@ -1,0 +1,26 @@
+services:
+  apex-cloud:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: apex-cloud-intelligence
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8787}:8787"
+    environment:
+      - PORT=8787
+      - APEX_OPERATING_MODE=${APEX_OPERATING_MODE:-INTELLIGENCE}
+      - APEX_API_KEY=${APEX_API_KEY:-change-me-in-production}
+      - APEX_CLOUD_POLL_SECONDS=${APEX_CLOUD_POLL_SECONDS:-300}
+    volumes:
+      - apex_data:/app/data
+      - apex_logs:/app/logs
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:8787/api/v1/cloud/health"]
+      interval: 30s
+      timeout: 8s
+      retries: 3
+
+volumes:
+  apex_data:
+  apex_logs:

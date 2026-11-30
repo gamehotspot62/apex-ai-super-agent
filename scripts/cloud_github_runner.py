@@ -134,6 +134,18 @@ def main() -> None:
 
     if alert_lines:
         send_optional_telegram_alert("🚀 *APEX GitHub Cloud Signal Update*\n" + "\n".join(alert_lines))
+    elif os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch":
+        summary_lines = [
+            f"• *{sym}*: `{s['direction']}` | `{s['stage']}` | Px={s['current_price']} | "
+            f"P(B)={s['prob_bullish']*100:.1f}% P(S)={s['prob_bearish']*100:.1f}% | "
+            f"Meta={s['meta_prob']*100:.1f}% | VolExp={s['vol_exp_prob']*100:.1f}% | {s['regime']}"
+            for sym, s in svc.latest_flat_signals.items()
+        ]
+        send_optional_telegram_alert(
+            "✅ *APEX GitHub Cloud Connected & Active*\n"
+            + "\n".join(summary_lines)
+            + "\n\nDashboard: https://gamehotspot62.github.io/apex-ai-super-agent/"
+        )
 
     logger.info("APEX GitHub Cloud live signals published to %s (%d assets)", out_dir, len(svc.latest_flat_signals))
 

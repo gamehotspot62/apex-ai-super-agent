@@ -4,7 +4,7 @@
 //|           Exness MetaTrader 5 Expert Advisor (Cloud + Local)     |
 //+------------------------------------------------------------------+
 #property copyright "APEX Quantitative Intelligence"
-#property version   "2.10"
+#property version   "2.11"
 #property description "APEX AI Super Agent v2.1: GitHub Cloud Pages + REST API + Local File bridge, Meta-Gate HUD, <5% DD RiskGuard."
 
 #include <Trade\Trade.mqh>
@@ -35,7 +35,7 @@ input bool                InpRequireDemoAccount     = true;                   //
 input bool                InpEmergencyKillSwitch    = false;                  // Master Emergency Kill Switch
 input string              InpBridgeSubdir           = "APEX";                 // Local Common\Files Subfolder
 input int                 InpPollIntervalSec        = 10;                     // Poll Timer (Seconds)
-input int                 InpMaxSignalAgeSec        = 1500;                   // Reject Signals Older Than (Sec; 25m for 15m GitHub cron)
+input int                 InpMaxSignalAgeSec        = 5400;                   // Reject Signals Older Than (Sec; 90m for H1 + GH Actions jitter)
 input double              InpRiskPerTradePct        = 0.30;                 // Risk Per Trade (%) — v2 <5% DD Target
 input double              InpMaxDailyLossPct        = 1.50;                 // Max Daily Loss (%)
 input double              InpMaxDrawdownPct         = 4.50;                 // Hard Max Portfolio Drawdown Cap (<5%)
@@ -364,8 +364,9 @@ int OnInit()
    g_risk.Init(rcfg);
 
    EventSetTimer(MathMax(1, InpPollIntervalSec));
-   Print("APEX_AI_SuperAgent v2 initialized | Symbol=", _Symbol, " | Canonical=", g_canonical_symbol,
+   Print("APEX_AI_SuperAgent v2.11 initialized | Symbol=", _Symbol, " | Canonical=", g_canonical_symbol,
          " | Transport=", EnumToString(InpTransportMode), " | Mode=", EnumToString(InpOperatingMode));
+   ProcessBridgeSignal();
    return(INIT_SUCCEEDED);
   }
 

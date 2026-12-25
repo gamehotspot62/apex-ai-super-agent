@@ -1,15 +1,15 @@
 {
   "service": "APEX_GITHUB_CLOUD",
-  "timestamp_utc": "2026-12-25T16:29:10.889359+00:00",
+  "timestamp_utc": "2026-12-25T21:32:37.617301+00:00",
   "operating_mode": "INTELLIGENCE",
   "assets": {
     "XAUUSD": {
-      "signal_id": "APEX-XAUUSD-20261225162908-35993A",
+      "signal_id": "APEX-XAUUSD-20261225213233-FB4980",
       "symbol": "XAUUSD",
       "broker_symbol": "XAUUSDm",
       "timeframe": "H1",
-      "timestamp_utc": "2026-12-25T16:29:08.424525+00:00",
-      "expires_utc": "2026-12-25T16:31:08.424525+00:00",
+      "timestamp_utc": "2026-12-25T21:32:33.078923+00:00",
+      "expires_utc": "2026-12-25T21:34:33.078923+00:00",
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_4_TRADE_READINESS",
       "direction": "BEARISH",
@@ -31,7 +31,7 @@
           0.9988
         ],
         "volatility_percentile": 52.0,
-        "trend_strength": 0.0958,
+        "trend_strength": 0.0968,
         "transition_probability": 0.0073,
         "tradable": true,
         "recommended_model_weights": {
@@ -66,13 +66,13 @@
         "horizon_minutes": 720,
         "prob_bullish": 0.4122,
         "prob_bearish": 0.51,
-        "prob_range": 0.0779,
+        "prob_range": 0.0778,
         "predicted_direction": "BEARISH",
         "abstained": false,
         "expected_move_atr": 1.805,
-        "expected_move_price": 23.0636,
+        "expected_move_price": 23.0634,
         "expected_adverse_excursion_atr": 0.942,
-        "expected_volatility_atr": 17.0654,
+        "expected_volatility_atr": 17.0653,
         "confidence": 0.51,
         "estimated_rr": 1.916,
         "calibration_method": "sigmoid_prefit",
@@ -81,38 +81,38 @@
         "top_features": [
           {
             "feature": "vol_bb_kc_squeeze_ratio",
-            "value": 2.18193,
-            "z_score": 1.279,
+            "value": 2.18144,
+            "z_score": 1.278,
             "importance": 0.0663,
             "influence_score": 0.0847
           },
           {
             "feature": "liq_dist_pdl_atr",
-            "value": 5.09484,
+            "value": 5.09487,
             "z_score": 0.832,
             "importance": 0.0718,
             "influence_score": 0.0598
           },
           {
-            "feature": "mom_cmf_20",
-            "value": 0.20792,
-            "z_score": 0.552,
-            "importance": 0.0918,
-            "influence_score": 0.0507
+            "feature": "vol_bb_width",
+            "value": 0.02299,
+            "z_score": 1.11,
+            "importance": 0.0455,
+            "influence_score": 0.0505
           },
           {
-            "feature": "vol_bb_width",
-            "value": 0.023,
-            "z_score": 1.111,
-            "importance": 0.0455,
-            "influence_score": 0.0506
+            "feature": "mom_cmf_20",
+            "value": 0.20548,
+            "z_score": 0.541,
+            "importance": 0.0918,
+            "influence_score": 0.0497
           },
           {
             "feature": "vol_realized_60",
-            "value": 0.0025,
-            "z_score": 0.642,
+            "value": 0.00251,
+            "z_score": 0.645,
             "importance": 0.0744,
-            "influence_score": 0.0478
+            "influence_score": 0.048
           }
         ]
       },
@@ -139,7 +139,7 @@
         "xasset_silver_ret1": 0.0,
         "xasset_silver_ret5": 0.0,
         "xasset_silver_z20": 0.0,
-        "xasset_gsr_z20": 0.71748,
+        "xasset_gsr_z20": 0.71908,
         "xasset_tips_etf_ret1": 0.0,
         "xasset_tips_etf_ret5": 0.0,
         "xasset_tips_etf_z20": 0.0,
@@ -155,15 +155,15 @@
         "Independent validation passed: agreement, regime, structure, and cost aligned"
       ],
       "supervisory_decision": "SELL_READY_MANUAL_APPROVAL",
-      "supervisory_rationale": "Mode=INTELLIGENCE | Stage=STAGE_4_TRADE_READINESS | Regime=WEAK_BULLISH_TREND | P(Bull)=41.22%, P(Bear)=51.00%, P(Range)=7.79% | RiskApproved=True (ALL_RISK_CONTROLS_PASSED)"
+      "supervisory_rationale": "Mode=INTELLIGENCE | Stage=STAGE_4_TRADE_READINESS | Regime=WEAK_BULLISH_TREND | P(Bull)=41.22%, P(Bear)=51.00%, P(Range)=7.78% | RiskApproved=True (ALL_RISK_CONTROLS_PASSED)"
     },
     "BTCUSD": {
-      "signal_id": "APEX-BTCUSD-20261225162909-8F38FE",
+      "signal_id": "APEX-BTCUSD-20261225213234-3CF3B5",
       "symbol": "BTCUSD",
       "broker_symbol": "BTCUSDm",
       "timeframe": "H1",
-      "timestamp_utc": "2026-12-25T16:29:09.457710+00:00",
-      "expires_utc": "2026-12-25T16:31:09.457710+00:00",
+      "timestamp_utc": "2026-12-25T21:32:34.924995+00:00",
+      "expires_utc": "2026-12-25T21:34:34.924995+00:00",
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_1_SURVEILLANCE",
       "direction": "NEUTRAL",
@@ -310,12 +310,12 @@
       "supervisory_rationale": "Mode=INTELLIGENCE | Stage=STAGE_1_SURVEILLANCE | Regime=WEAK_BEARISH_TREND | P(Bull)=31.95%, P(Bear)=48.65%, P(Range)=19.40% | RiskApproved=False (MODEL_ABSTAINED_OR_NEUTRAL)"
     },
     "USOIL": {
-      "signal_id": "APEX-USOIL-20261225162910-2E83BC",
+      "signal_id": "APEX-USOIL-20261225213236-716BA8",
       "symbol": "USOIL",
       "broker_symbol": "USOILm",
       "timeframe": "H1",
-      "timestamp_utc": "2026-12-25T16:29:10.362081+00:00",
-      "expires_utc": "2026-12-25T16:31:10.362081+00:00",
+      "timestamp_utc": "2026-12-25T21:32:36.579704+00:00",
+      "expires_utc": "2026-12-25T21:34:36.579704+00:00",
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_1_SURVEILLANCE",
       "direction": "NEUTRAL",
@@ -336,7 +336,7 @@
           0.0002,
           0.9982
         ],
-        "volatility_percentile": 52.0,
+        "volatility_percentile": 50.0,
         "trend_strength": 0.0452,
         "transition_probability": 0.0121,
         "tradable": true,
@@ -370,16 +370,16 @@
         "timeframe": "H1",
         "timestamp_utc": "2026-12-24 18:00:00+00:00",
         "horizon_minutes": 720,
-        "prob_bullish": 0.4142,
-        "prob_bearish": 0.3468,
-        "prob_range": 0.239,
+        "prob_bullish": 0.4137,
+        "prob_bearish": 0.3463,
+        "prob_range": 0.24,
         "predicted_direction": "NEUTRAL",
         "abstained": true,
         "expected_move_atr": 1.581,
-        "expected_move_price": 0.7612,
+        "expected_move_price": 0.7611,
         "expected_adverse_excursion_atr": 0.968,
-        "expected_volatility_atr": 0.5951,
-        "confidence": 0.4142,
+        "expected_volatility_atr": 0.595,
+        "confidence": 0.4137,
         "estimated_rr": 1.633,
         "calibration_method": "sigmoid_prefit",
         "model_version": "v20261129_113046",
@@ -415,10 +415,10 @@
           },
           {
             "feature": "vol_realized_60",
-            "value": 0.00433,
-            "z_score": 0.348,
+            "value": 0.00432,
+            "z_score": 0.347,
             "importance": 0.0762,
-            "influence_score": 0.0266
+            "influence_score": 0.0265
           }
         ]
       },
@@ -431,7 +431,7 @@
         "risk_amount_usd": 0.0,
         "risk_pct": 0.0,
         "stop_loss": 80.16,
-        "take_profit": 82.086,
+        "take_profit": 82.085,
         "invalidation_level": 80.16,
         "estimated_rr": 1.5
       },
@@ -439,7 +439,7 @@
         "VOLATILITY_SQUEEZE_COMPRESSION",
         "EXTREME_LEADING_FEATURE:xasset_wti_brent_spread (z=-14.81)",
         "EXTREME_LEADING_FEATURE:time_sess_ny (z=+2.09)",
-        "Early BULLISH build-up (p=41.42%, alerts=3)"
+        "Early BULLISH build-up (p=41.37%, alerts=3)"
       ],
       "cross_asset_summary": {
         "xasset_brent_ret1": 0.0,
@@ -465,18 +465,18 @@
         "Abstained: calibrated probability below validated threshold"
       ],
       "supervisory_decision": "ABSTAIN_NO_TRADE",
-      "supervisory_rationale": "Mode=INTELLIGENCE | Stage=STAGE_1_SURVEILLANCE | Regime=WEAK_BEARISH_TREND | P(Bull)=41.42%, P(Bear)=34.68%, P(Range)=23.90% | RiskApproved=False (MODEL_ABSTAINED_OR_NEUTRAL)"
+      "supervisory_rationale": "Mode=INTELLIGENCE | Stage=STAGE_1_SURVEILLANCE | Regime=WEAK_BEARISH_TREND | P(Bull)=41.37%, P(Bear)=34.63%, P(Range)=24.00% | RiskApproved=False (MODEL_ABSTAINED_OR_NEUTRAL)"
     }
   },
   "flat_signals": {
     "XAUUSD": {
-      "signal_id": "APEX-XAUUSD-20261225162908-35993A",
+      "signal_id": "APEX-XAUUSD-20261225213233-FB4980",
       "canonical_symbol": "XAUUSD",
       "broker_symbol": "XAUUSDm",
       "timeframe": "H1",
-      "timestamp_utc": "2026-12-25T16:29:08.424525+00:00",
-      "epoch_utc": 1798216148,
-      "expires_epoch_utc": 1798216268,
+      "timestamp_utc": "2026-12-25T21:32:33.078923+00:00",
+      "epoch_utc": 1798234354,
+      "expires_epoch_utc": 1798234474,
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_4_TRADE_READINESS",
       "direction": "BEARISH",
@@ -491,7 +491,7 @@
       "recommended_lots": 0.0,
       "prob_bullish": 0.4122,
       "prob_bearish": 0.51,
-      "prob_range": 0.0779,
+      "prob_range": 0.0778,
       "meta_prob": 0.3365,
       "vol_exp_prob": 0.8389,
       "meta_gate_passed": false,
@@ -511,13 +511,13 @@
       "magic_number": 775101
     },
     "BTCUSD": {
-      "signal_id": "APEX-BTCUSD-20261225162909-8F38FE",
+      "signal_id": "APEX-BTCUSD-20261225213234-3CF3B5",
       "canonical_symbol": "BTCUSD",
       "broker_symbol": "BTCUSDm",
       "timeframe": "H1",
-      "timestamp_utc": "2026-12-25T16:29:09.457710+00:00",
-      "epoch_utc": 1798216149,
-      "expires_epoch_utc": 1798216269,
+      "timestamp_utc": "2026-12-25T21:32:34.924995+00:00",
+      "epoch_utc": 1798234355,
+      "expires_epoch_utc": 1798234475,
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_1_SURVEILLANCE",
       "direction": "NEUTRAL",
@@ -552,13 +552,13 @@
       "magic_number": 775102
     },
     "USOIL": {
-      "signal_id": "APEX-USOIL-20261225162910-2E83BC",
+      "signal_id": "APEX-USOIL-20261225213236-716BA8",
       "canonical_symbol": "USOIL",
       "broker_symbol": "USOILm",
       "timeframe": "H1",
-      "timestamp_utc": "2026-12-25T16:29:10.362081+00:00",
-      "epoch_utc": 1798216150,
-      "expires_epoch_utc": 1798216270,
+      "timestamp_utc": "2026-12-25T21:32:36.579704+00:00",
+      "epoch_utc": 1798234357,
+      "expires_epoch_utc": 1798234477,
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_1_SURVEILLANCE",
       "direction": "NEUTRAL",
@@ -567,17 +567,17 @@
       "entry_zone_low": 80.81,
       "entry_zone_high": 81.05,
       "stop_loss": 80.16,
-      "take_profit": 82.086,
+      "take_profit": 82.085,
       "target_zone_2": 80.208,
       "invalidation_level": 80.16,
       "recommended_lots": 0.0,
-      "prob_bullish": 0.4142,
-      "prob_bearish": 0.3468,
-      "prob_range": 0.239,
+      "prob_bullish": 0.4137,
+      "prob_bearish": 0.3463,
+      "prob_range": 0.24,
       "meta_prob": 0.3976,
       "vol_exp_prob": 0.5899,
       "meta_gate_passed": false,
-      "confidence": 0.4142,
+      "confidence": 0.4137,
       "estimated_rr": 1.633,
       "regime": "WEAK_BEARISH_TREND",
       "h4_bias": "NEUTRAL",

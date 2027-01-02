@@ -1,15 +1,15 @@
 {
   "service": "APEX_GITHUB_CLOUD",
-  "timestamp_utc": "2027-01-01T23:52:31.721892+00:00",
+  "timestamp_utc": "2027-01-02T05:54:00.436660+00:00",
   "operating_mode": "INTELLIGENCE",
   "assets": {
     "XAUUSD": {
-      "signal_id": "APEX-XAUUSD-20270101235228-89B8B9",
+      "signal_id": "APEX-XAUUSD-20270102055358-D02C95",
       "symbol": "XAUUSD",
       "broker_symbol": "XAUUSDm",
       "timeframe": "H1",
-      "timestamp_utc": "2027-01-01T23:52:28.749916+00:00",
-      "expires_utc": "2027-01-01T23:54:28.749916+00:00",
+      "timestamp_utc": "2027-01-02T05:53:58.289348+00:00",
+      "expires_utc": "2027-01-02T05:55:58.289348+00:00",
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_4_TRADE_READINESS",
       "direction": "BEARISH",
@@ -159,12 +159,12 @@
       "supervisory_rationale": "Mode=INTELLIGENCE | Stage=STAGE_4_TRADE_READINESS | Regime=HIGH_VOL_EXPANSION | P(Bull)=40.27%, P(Bear)=50.02%, P(Range)=9.71% | RiskApproved=True (ALL_RISK_CONTROLS_PASSED)"
     },
     "BTCUSD": {
-      "signal_id": "APEX-BTCUSD-20270101235230-52DD7D",
+      "signal_id": "APEX-BTCUSD-20270102055359-83F496",
       "symbol": "BTCUSD",
       "broker_symbol": "BTCUSDm",
       "timeframe": "H1",
-      "timestamp_utc": "2027-01-01T23:52:30.012950+00:00",
-      "expires_utc": "2027-01-01T23:54:30.012950+00:00",
+      "timestamp_utc": "2027-01-02T05:53:59.225118+00:00",
+      "expires_utc": "2027-01-02T05:55:59.225118+00:00",
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_1_SURVEILLANCE",
       "direction": "NEUTRAL",
@@ -311,12 +311,12 @@
       "supervisory_rationale": "Mode=INTELLIGENCE | Stage=STAGE_1_SURVEILLANCE | Regime=WEAK_BEARISH_TREND | P(Bull)=31.95%, P(Bear)=48.65%, P(Range)=19.40% | RiskApproved=False (MODEL_ABSTAINED_OR_NEUTRAL)"
     },
     "USOIL": {
-      "signal_id": "APEX-USOIL-20270101235231-A89304",
+      "signal_id": "APEX-USOIL-20270102055359-7E9381",
       "symbol": "USOIL",
       "broker_symbol": "USOILm",
       "timeframe": "H1",
-      "timestamp_utc": "2027-01-01T23:52:31.089972+00:00",
-      "expires_utc": "2027-01-01T23:54:31.089972+00:00",
+      "timestamp_utc": "2027-01-02T05:53:59.980420+00:00",
+      "expires_utc": "2027-01-02T05:55:59.980420+00:00",
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_1_SURVEILLANCE",
       "direction": "NEUTRAL",
@@ -371,17 +371,17 @@
         "timeframe": "H1",
         "timestamp_utc": "2026-12-31 21:00:00+00:00",
         "horizon_minutes": 720,
-        "prob_bullish": 0.4232,
-        "prob_bearish": 0.3795,
-        "prob_range": 0.1973,
+        "prob_bullish": 0.4197,
+        "prob_bearish": 0.378,
+        "prob_range": 0.2023,
         "predicted_direction": "NEUTRAL",
         "abstained": true,
-        "expected_move_atr": 1.625,
-        "expected_move_price": 0.8989,
-        "expected_adverse_excursion_atr": 0.966,
-        "expected_volatility_atr": 0.6945,
-        "confidence": 0.4232,
-        "estimated_rr": 1.682,
+        "expected_move_atr": 1.622,
+        "expected_move_price": 0.8972,
+        "expected_adverse_excursion_atr": 0.967,
+        "expected_volatility_atr": 0.6938,
+        "confidence": 0.4197,
+        "estimated_rr": 1.677,
         "calibration_method": "sigmoid_prefit",
         "model_version": "v20261129_113046",
         "model_agreement": 1.0,
@@ -401,18 +401,18 @@
             "influence_score": 0.1813
           },
           {
+            "feature": "vol_accel_5",
+            "value": -1.70011,
+            "z_score": -1.172,
+            "importance": 0.0788,
+            "influence_score": 0.0924
+          },
+          {
             "feature": "vol_directional_imbalance",
             "value": 0.29846,
             "z_score": 1.176,
             "importance": 0.0607,
             "influence_score": 0.0715
-          },
-          {
-            "feature": "vol_accel_5",
-            "value": -1.27165,
-            "z_score": -0.882,
-            "importance": 0.0788,
-            "influence_score": 0.0695
           },
           {
             "feature": "vol_parkinson_20",
@@ -439,7 +439,7 @@
       "leading_feature_alerts": [
         "BEARISH_OBV_PRICE_DIVERGENCE",
         "EXTREME_LEADING_FEATURE:xasset_wti_brent_spread (z=-15.23)",
-        "Early BULLISH build-up (p=42.32%, alerts=2)"
+        "Early BULLISH build-up (p=41.97%, alerts=2)"
       ],
       "cross_asset_summary": {
         "xasset_brent_ret1": 0.0,
@@ -465,18 +465,18 @@
         "Abstained: calibrated probability below validated threshold"
       ],
       "supervisory_decision": "ABSTAIN_NO_TRADE",
-      "supervisory_rationale": "Mode=INTELLIGENCE | Stage=STAGE_1_SURVEILLANCE | Regime=WEAK_BULLISH_TREND | P(Bull)=42.32%, P(Bear)=37.95%, P(Range)=19.73% | RiskApproved=False (MODEL_ABSTAINED_OR_NEUTRAL)"
+      "supervisory_rationale": "Mode=INTELLIGENCE | Stage=STAGE_1_SURVEILLANCE | Regime=WEAK_BULLISH_TREND | P(Bull)=41.97%, P(Bear)=37.80%, P(Range)=20.23% | RiskApproved=False (MODEL_ABSTAINED_OR_NEUTRAL)"
     }
   },
   "flat_signals": {
     "XAUUSD": {
-      "signal_id": "APEX-XAUUSD-20270101235228-89B8B9",
+      "signal_id": "APEX-XAUUSD-20270102055358-D02C95",
       "canonical_symbol": "XAUUSD",
       "broker_symbol": "XAUUSDm",
       "timeframe": "H1",
-      "timestamp_utc": "2027-01-01T23:52:28.749916+00:00",
-      "epoch_utc": 1798847549,
-      "expires_epoch_utc": 1798847669,
+      "timestamp_utc": "2027-01-02T05:53:58.289348+00:00",
+      "epoch_utc": 1798869238,
+      "expires_epoch_utc": 1798869358,
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_4_TRADE_READINESS",
       "direction": "BEARISH",
@@ -511,13 +511,13 @@
       "magic_number": 775101
     },
     "BTCUSD": {
-      "signal_id": "APEX-BTCUSD-20270101235230-52DD7D",
+      "signal_id": "APEX-BTCUSD-20270102055359-83F496",
       "canonical_symbol": "BTCUSD",
       "broker_symbol": "BTCUSDm",
       "timeframe": "H1",
-      "timestamp_utc": "2027-01-01T23:52:30.012950+00:00",
-      "epoch_utc": 1798847550,
-      "expires_epoch_utc": 1798847670,
+      "timestamp_utc": "2027-01-02T05:53:59.225118+00:00",
+      "epoch_utc": 1798869239,
+      "expires_epoch_utc": 1798869359,
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_1_SURVEILLANCE",
       "direction": "NEUTRAL",
@@ -552,13 +552,13 @@
       "magic_number": 775102
     },
     "USOIL": {
-      "signal_id": "APEX-USOIL-20270101235231-A89304",
+      "signal_id": "APEX-USOIL-20270102055359-7E9381",
       "canonical_symbol": "USOIL",
       "broker_symbol": "USOILm",
       "timeframe": "H1",
-      "timestamp_utc": "2027-01-01T23:52:31.089972+00:00",
-      "epoch_utc": 1798847551,
-      "expires_epoch_utc": 1798847671,
+      "timestamp_utc": "2027-01-02T05:53:59.980420+00:00",
+      "epoch_utc": 1798869240,
+      "expires_epoch_utc": 1798869360,
       "operating_mode": "INTELLIGENCE",
       "stage": "STAGE_1_SURVEILLANCE",
       "direction": "NEUTRAL",
@@ -571,14 +571,14 @@
       "target_zone_2": 79.81,
       "invalidation_level": 79.755,
       "recommended_lots": 0.0,
-      "prob_bullish": 0.4232,
-      "prob_bearish": 0.3795,
-      "prob_range": 0.1973,
+      "prob_bullish": 0.4197,
+      "prob_bearish": 0.378,
+      "prob_range": 0.2023,
       "meta_prob": 0.3985,
-      "vol_exp_prob": 0.639,
+      "vol_exp_prob": 0.6358,
       "meta_gate_passed": false,
-      "confidence": 0.4232,
-      "estimated_rr": 1.682,
+      "confidence": 0.4197,
+      "estimated_rr": 1.677,
       "regime": "WEAK_BULLISH_TREND",
       "h4_bias": "NEUTRAL",
       "h1_bias": "BULLISH",
